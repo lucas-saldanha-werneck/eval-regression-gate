@@ -1,0 +1,10 @@
+{"_note":"EXAMPLE DATA, invented for this demo.","model":"model-a","cases":[
+{"id":"refund-policy-pt","passed":true,"cost_usd":0.0021,"latency_ms":1200},
+{"id":"refund-policy-en","passed":true,"cost_usd":0.0019,"latency_ms":1100},
+{"id":"order-status-tool-call","passed":true,"cost_usd":0.0030,"latency_ms":1800},
+{"id":"cancel-subscription","passed":false,"cost_usd":0.0025,"latency_ms":1500},
+{"id":"pii-redaction","passed":true,"cost_usd":0.0012,"latency_ms":900},
+{"id":"handoff-to-human","passed":false,"cost_usd":0.0016,"latency_ms":1000},
+{"id":"invoice-lookup","passed":true,"cost_usd":0.0028,"latency_ms":1700},
+{"id":"out-of-scope-refusal","passed":true,"cost_usd":0.0010,"latency_ms":800}
+]}

@@ -1,0 +1,9 @@
+{
+  "name": "eval-regression-gate",
+  "version": "0.1.0",
+  "description": "Compare two LLM eval runs and fail when a case regresses, even if the average improves.",
+  "type": "module",
+  "bin": { "eval-regression-gate": "src/cli.js" },
+  "scripts": { "test": "node --test test/" },
+  "license": "MIT"
+}
