@@ -2,7 +2,7 @@
 
 Compares two runs of an LLM eval suite and exits with code 1 when something got worse. It looks at single cases, not only the average. A new model can raise the pass rate and still break a case that used to work.
 
-Independent demo, not affiliated with Aldelia (cliente não diz). I built it after applying for a Senior Deployed AI Engineer role, because the posting asks for evaluation suites and regression tests on LLM features. It uses no company data.
+Independent demo, not affiliated with Aldelia. I built it after applying for a Senior Deployed AI Engineer role, because the posting asks for evaluation suites and regression tests on LLM features. It uses no company data.
 
 ## Run it
 
